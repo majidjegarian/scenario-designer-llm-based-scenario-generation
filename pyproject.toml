@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scenario-designer-llm-based-scenario-generation"
+version = "1.0.0"
+description = "Chatbot and LLM-based Scenario Designer that turn a user request into abstract driving scenarios"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["langchain-core>=0.3"]
+
+[project.optional-dependencies]
+llm = ["torch>=2.1", "transformers>=4.43", "accelerate>=0.30", "bitsandbytes>=0.43", "langchain-huggingface>=0.1"]
+chatbot = ["chainlit>=2.0", "psycopg2-binary>=2.9"]
+dev = ["ruff"]
+
+[project.scripts]
+scenario-designer = "scenario_designer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scenario_designer*", "chatbot*"]
+
+[tool.setuptools.package-data]
+scenario_designer = ["demo_response.md"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["chatbot", "scenario_designer", "tests"]

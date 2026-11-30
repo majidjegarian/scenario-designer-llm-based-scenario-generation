@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Chainlit runtime files and user data
+.chainlit/
+.files/
+chat_logs/
+chatbot/public/tutorial.mp4
+
+# Model weights and outputs
+*.safetensors
+/outputs/
+*.log

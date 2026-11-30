@@ -1,0 +1,8 @@
+{
+  "env_type": "Urban",
+  "road_type": "Intersection",
+  "road_users": "Pedestrians",
+  "user_goal": "test emergency braking performance",
+  "no_of_scenarios": 3,
+  "user_query": "Scenarios with pedestrians crossing during turning maneuvers"
+}

@@ -1,0 +1,11 @@
+# Scenario Designer
+langchain-core>=0.3
+langchain-huggingface>=0.1
+torch>=2.1
+transformers>=4.43
+accelerate>=0.30
+bitsandbytes>=0.43
+
+# Chatbot
+chainlit>=2.0
+psycopg2-binary>=2.9
