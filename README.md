@@ -1,9 +1,16 @@
 # Chatbot and Scenario Designer for LLM-Based Scenario Generation
 
 [![tests](https://github.com/majidjegarian/scenario-designer-llm-based-scenario-generation/actions/workflows/tests.yml/badge.svg)](https://github.com/majidjegarian/scenario-designer-llm-based-scenario-generation/actions/workflows/tests.yml)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Paper: IAVVC 2025](https://img.shields.io/badge/paper-IAVVC%202025-b31b1b)](https://doi.org/10.1109/IAVVC61942.2025.11219551)
+[![python: 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![paper: IAVVC 2025](https://img.shields.io/badge/paper-IAVVC%202025-b31b1b)](https://doi.org/10.1109/IAVVC61942.2025.11219551)
+
+[![LangChain: prompt | model | parser](https://img.shields.io/badge/LangChain-prompt%20%7C%20model%20%7C%20parser-1C3C3C?logo=langchain&logoColor=white)](#2-scenario-designer)
+[![Llama 3.1 8B: 4-bit NF4](https://img.shields.io/badge/Llama%203.1%208B-4--bit%20NF4-0467DF?logo=meta&logoColor=white)](#2-scenario-designer)
+[![transformers: bitsandbytes](https://img.shields.io/badge/transformers-bitsandbytes-FFD21E?logo=huggingface)](#2-scenario-designer)
+[![prompting: ReAct | structured JSON](https://img.shields.io/badge/prompting-ReAct%20%7C%20structured%20JSON-6f42c1)](#2-scenario-designer)
+[![Chainlit: chat UI](https://img.shields.io/badge/Chainlit-chat%20UI-F80061)](#1-chatbot)
+[![PostgreSQL: login](https://img.shields.io/badge/PostgreSQL-login-4169E1?logo=postgresql&logoColor=white)](#1-chatbot)
 
 A chat interface and an LLM-based Scenario Designer that turn a user's request for a driving scenario into abstract scenarios: a short narrative and a structured JSON representation for each one.
 
