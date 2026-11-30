@@ -1,5 +1,10 @@
 # Chatbot and Scenario Designer for LLM-Based Scenario Generation
 
+[![tests](https://github.com/majidjegarian/scenario-designer-llm-based-scenario-generation/actions/workflows/tests.yml/badge.svg)](https://github.com/majidjegarian/scenario-designer-llm-based-scenario-generation/actions/workflows/tests.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Paper: IAVVC 2025](https://img.shields.io/badge/paper-IAVVC%202025-b31b1b)](https://doi.org/10.1109/IAVVC61942.2025.11219551)
+
 A chat interface and an LLM-based Scenario Designer that turn a user's request for a driving scenario into abstract scenarios: a short narrative and a structured JSON representation for each one.
 
 **[Watch the demo video](https://drive.google.com/file/d/1hjnhE4O1YeLge5VWw5rGbchtBv3kU9-Q/view?usp=sharing)**: configuring the ODD in the settings panel and generating abstract scenarios.
@@ -53,11 +58,11 @@ The Chatbot (`chatbot/app.py`) is a [Chainlit](https://chainlit.io/) web app.
 - **Session and log.** The dialogue is kept in a session history. Each interaction is appended to a JSON file per user (`chatbot/chat_log.py`), with the timestamp, the settings, the payload and the generated output. This keeps a record of which input produced which scenarios.
 
 <p align="center">
-  <img src="docs/images/welcome_screen.png" alt="Welcome screen with tutorial video" width="49%">
-  <img src="docs/images/settings_panel.png" alt="Settings panel" width="49%">
+  <img src="docs/images/ui_welcome_screen.png" alt="Welcome screen with tutorial video" width="49%">
+  <img src="docs/images/ui_settings_panel.png" alt="Settings panel" width="49%">
 </p>
 
-![A request typed in the chat](docs/images/user_request.png)
+![A request typed in the chat](docs/images/ui_user_request.png)
 
 ### 2. Scenario Designer
 
@@ -119,9 +124,17 @@ The model is told to do this reasoning internally and to return only the final s
 
 The narrative is for people; the JSON is the hand-off to the Scenario Developer.
 
-<!-- Figure: three abstract scenarios in the chat UI (thesis Figure 6.5)
-![Generated abstract scenarios](docs/images/abstract_scenarios.png)
--->
+In the chat UI, the answer to a request for three scenarios looks like this:
+
+![Abstract scenario 1 in the chat UI](docs/images/ui_abstract_scenario_1.png)
+
+<details>
+<summary>Abstract scenarios 2 and 3</summary>
+
+![Abstract scenario 2 in the chat UI](docs/images/ui_abstract_scenario_2.png)
+![Abstract scenario 3 in the chat UI](docs/images/ui_abstract_scenario_3.png)
+
+</details>
 
 ## Results
 
