@@ -2,9 +2,7 @@
 
 A chat interface and an LLM-based Scenario Designer that turn a user's request for a driving scenario into abstract scenarios: a short narrative and a structured JSON representation for each one.
 
-<!-- Demo video: re-record with the current app and add the link here, e.g.
-**[Watch the demo video](https://...)**: configuring the ODD in the settings panel and generating three abstract scenarios.
--->
+**[Watch the demo video](https://drive.google.com/file/d/1hjnhE4O1YeLge5VWw5rGbchtBv3kU9-Q/view?usp=sharing)**: configuring the ODD in the settings panel and generating abstract scenarios.
 
 ## Highlights
 
@@ -28,9 +26,7 @@ This repository contains the **Chatbot** and the **Scenario Designer**, the fron
 
 A request in free text alone is usually underspecified: the environment, the road layout or the road users are missing, and the model fills the gaps freely. The Chatbot therefore combines free text with structured controls. The Scenario Designer turns both into abstract scenarios: the actors, their behaviors and the environment are fixed, but numerical parameters are left for the Scenario Developer.
 
-<!-- Figure: runtime sequence Chatbot -> Scenario Designer -> prompt template -> LLM (thesis Figure 5.2)
-![Runtime sequence](docs/images/runtime_sequence.png)
--->
+![Runtime sequence: Chatbot, Scenario Designer, prompt template and LLM](docs/images/runtime_sequence.png)
 
 ### 1. Chatbot
 
@@ -56,10 +52,12 @@ The Chatbot (`chatbot/app.py`) is a [Chainlit](https://chainlit.io/) web app.
   Unselected fields are passed as `Not specified`, so the model may vary them. The test category is recorded with the request but not yet used by the prompt.
 - **Session and log.** The dialogue is kept in a session history. Each interaction is appended to a JSON file per user (`chatbot/chat_log.py`), with the timestamp, the settings, the payload and the generated output. This keeps a record of which input produced which scenarios.
 
-<!-- Figures: welcome screen and settings panel (thesis Figures 6.2 and 6.3)
-![Welcome screen](docs/images/welcome_screen.png)
-![Settings panel](docs/images/settings_panel.png)
--->
+<p align="center">
+  <img src="docs/images/welcome_screen.png" alt="Welcome screen with tutorial video" width="49%">
+  <img src="docs/images/settings_panel.png" alt="Settings panel" width="49%">
+</p>
+
+![A request typed in the chat](docs/images/user_request.png)
 
 ### 2. Scenario Designer
 
